@@ -1,7 +1,7 @@
 import React from "react";
 import { Mail, Phone, Github, Linkedin, Download } from "lucide-react";
 import { motion } from "framer-motion";
-import profile from "../assests/coat1.jpeg";
+import profile from "../assests/ChatGPT Image Sep 16, 2026, 11_12_53 AM.png";
 
 const container = {
   hidden: { opacity: 0 },
@@ -52,7 +52,7 @@ const Resume = () => {
           </h1>
 
           <p className="text-pink-200 mt-2 text-base tracking-wide">
-            FRONTEND DEVELOPER
+            MERN STACK DEVELOPER
           </p>
 
           {/* Contact */}
@@ -110,7 +110,7 @@ const Resume = () => {
                 EXPERIENCE
               </h3>
               <p className="text-sm text-pink-200">
-                <strong>Frontend Developer Intern</strong><br />
+                <strong>MERN Developer Intern</strong><br />
                 SanTechnovation <br />
                 2025 – 2026 <br /><br />
                 • Built responsive React apps <br />
@@ -129,7 +129,7 @@ const Resume = () => {
                 SKILLS
               </h3>
               <div className="flex flex-wrap gap-2 text-sm">
-                {["HTML", "CSS", "JavaScript", "React", "Tailwind"]
+                {["HTML", "CSS", "Tailwind", "JavaScript", "React.js", "Express.js", "Node.js", "MongoDB"]
                   .map((skill, index) => (
                     <span
                       key={index}
@@ -145,9 +145,9 @@ const Resume = () => {
                 PROJECT
               </h3>
               <p className="text-sm text-pink-200">
-                <strong>Online Voting System</strong><br />
-                • Responsive UI <br />
-                • Form validation
+                <strong>Technova job application system</strong><br />
+                <strong>RoadGuard AI</strong><br />
+                <strong>Portfolio Website</strong><br />
               </p>
             </div>
 

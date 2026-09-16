@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import profile from "../assests/coat1.jpeg";
+import profile from "../assests/ChatGPT Image Sep 16, 2026, 11_12_53 AM.png";
 import About from "./About";
 import Education from "./Education";
 import Project from "./Project";
@@ -42,7 +42,7 @@ const Frontpage = () => {
             </h1>
 
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-pink-500">
-              👩‍💻 Frontend Developer
+              👩‍💻 MERN Stack Developer
             </h2>
 
             <p className="text-gray-200 max-w-md mx-auto md:mx-0 leading-relaxed">

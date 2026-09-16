@@ -4,8 +4,13 @@ import { motion } from "framer-motion";
 const technicalSkills = [
   { name: "HTML", level: 90 },
   { name: "CSS", level: 85 },
+  { name: "Tailwind.CSS", level: 90 },
   { name: "JavaScript", level: 80 },
   { name: "React.js", level: 75 },
+  { name: "Express.js", level: 78 },
+  { name: "Node.js", level: 70 },
+  { name: "MongoDB", level: 85 },
+
 ];
 
 const softSkills = [
@@ -19,7 +24,7 @@ const Skills = () => {
   return (
     <section className="relative min-h-screen w-full
       bg-gradient-to-br from-[#1a0033] via-[#2d004d] to-[#0b1d5e]
-      text-white px-6 md:px-16 py-16 overflow-hidden">
+      text-white px-6 md:px-10 py-10 overflow-hidden">
 
       {/* Background Glow */}
       <div className="absolute w-72 h-72 bg-pink-500/15 rounded-full blur-3xl top-10 left-10"></div>
