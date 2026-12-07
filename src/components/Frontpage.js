@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import profile from "../assests/ChatGPT Image Sep 16, 2026, 11_12_53 AM.png";
+import profile from "../assests/Circular Portrait on Red Background.png";
 import About from "./About";
 import Education from "./Education";
 import Project from "./Project";
@@ -73,13 +73,16 @@ const Frontpage = () => {
             transition={{ duration: 0.8 }}
             className="flex justify-center mt-10 md:mt-0"
           >
-            <div className="relative w-[280px] h-[280px] rounded-full p-1 bg-gradient-to-r from-pink-500 to-purple-500 shadow-2xl">
+            <div className="relative w-[290px] h-[290px] rounded-full p-1 bg-gradient-to-r from-pink-500 to-purple-500 shadow-2xl">
+
               <div className="w-full h-full rounded-full overflow-hidden bg-black">
+
                 <img
                   src={profile}
                   alt="profile"
-                  className="w-full h-full object-cover hover:scale-110 transition duration-500"
+                  className="w-full h-full object-cover object-center scale-110 hover:scale-125 transition-transform duration-500"
                 />
+
               </div>
             </div>
           </motion.div>
